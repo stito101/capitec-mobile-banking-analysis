@@ -1,4 +1,4 @@
-# capitec-mobile-banking-analysis
+# Capitec Bank – Mobile Banking Maintenance Communication Improvement
 Academic business analysis project focused on improving customer communication during scheduled mobile banking maintenance.
 Capitec Bank – Mobile Banking Maintenance Communication Improvement
 
